@@ -1,2 +1,2 @@
 # Naveena-Bharathi-B
-Aspiring Data Analyst
+Power BI dashboard project
