@@ -1,4 +1,4 @@
-# Naveena-Bharathi-B
+
 Power BI dashboard project
 
 **E-Commerce Sales Dashboard**
